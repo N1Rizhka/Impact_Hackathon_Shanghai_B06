@@ -13,6 +13,7 @@ Contents
 --------
 clubs/ diamonds/ hearts/ spades/   — all ranks for that suit
 aces/ jacks/ queens/ kings/ jokers/
+backs/                             — shared card back
 full_deck_board.png                — overview of every card
 full_deck_board_hires.png          — larger overview
 
