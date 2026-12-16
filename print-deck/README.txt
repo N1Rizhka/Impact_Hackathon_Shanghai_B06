@@ -26,3 +26,8 @@ Print notes
 Source sheets were moderate resolution; _print_300dpi files are
 high-quality upscales for layout. Prefer CMYK conversion at the shop.
 Recommend ~300 gsm card stock and rounded corners.
+
+Flat print-shop ZIP
+-------------------
+../print-deck-print-only.zip — 55 printable PNGs only (750×1050), no subfolders:
+  52 suit cards + 2 jokers + card_back_print_300dpi.png
